@@ -30,8 +30,9 @@
 
 
 body{
-    font-family: "poppins", sans-serif;
-    font-weight: 400;
+    font-family: "forma-djr-display", sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.1cap;
 }
 
 .mytable{
@@ -39,8 +40,7 @@ body{
 }
 
 .mainhead{
-    font-size: x-large;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .head{
@@ -49,9 +49,9 @@ body{
 }
 
 .btn{
-    font-size:large;
-    font-weight: 600;
+    font-weight: 500;
     border-radius: 0px;
+    letter-spacing: 0.1cap;
 }
 
 .btn:hover{
@@ -64,8 +64,8 @@ body{
 }
 
 .tablehead{
-    font-size: x-large;
     font-weight: 600;
+    letter-spacing: 0.1cap;
 }
 
 .tablecap{
