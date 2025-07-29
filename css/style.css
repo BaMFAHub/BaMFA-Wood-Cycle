@@ -37,26 +37,23 @@ a{
 }
 
 .navbar{
-    border-bottom: 2px solid;
+    border-bottom: 1px solid;
 }
 
 .navbar-brand{
-    font-size: 2rem;
-    font-family: "forma-djr-display", sans-serif;
-    font-weight: 700;
-    font-style:normal;
+    font-family: "granville", sans-serif;
+    font-weight: 900;
+    font-style: normal;
     border-bottom: 0px solid;
 }
 
 .bi{
-    font-size: 2rem;
     color: #000000;
 }
 
 /* Navigation */
 .navbar-nav{
-    font-size: 1.2rem;
-    font-family: "forma-djr-display", sans-serif;
+    font-family: "granville", sans-serif;
     font-weight: 700;
     font-style: normal;
     border-bottom: 0px solid;
@@ -69,14 +66,15 @@ a{
 
 /* Navigation links shadow */
 .nav-link:hover{
-    border: 2px solid black;
+    border: 1px solid black;
     border-radius: 0px;
-    box-shadow: 2px 2px;
+    box-shadow: 1px 1px;
 }
 
 body{
-    font-family: "poppins", sans-serif;
+    font-family: "forma-djr-display", sans-serif;
     font-weight: 500;
+    letter-spacing: 0.1cap;
 }
 
 @media screen and (max-width: 992px) {
@@ -88,59 +86,49 @@ body{
 
 @media screen and (min-width: 992px) {
     .frame {
-        border: 2px solid black;
+        border: 1px solid black;
         border-radius: 0px;
-        box-shadow: 1.5px 1.5px; 
+        box-shadow: 1px 1px; 
     }
 }
 
 @media screen and (max-width: 576px) {
-    .frametext {
-        font-size: 3.8vw;         
+    .frametext {       
     }
     
     .maptext{
-        font-size: 3vw;
     }
 }
 
 @media (min-width:576px) and (max-width:768px) {
-    .frametext {
-        font-size: 3vw;         
+    .frametext {        
     }
 
     .maptext{
-        font-size: 2.4vw;
     }
 }
 
 @media (min-width:768px) and (max-width:992px) {
-    .frametext {
-        font-size: 2.4vw;         
+    .frametext {      
     }
 
     .maptext{
-        font-size: 2vw ;
     }
 }
 
 @media (min-width:992px) and (max-width:1400px) {
-    .frametext {
-        font-size: 1.4vw;         
+    .frametext {       
     }
 
     .maptext{
-        font-size: 1.2vw;
     }
 }
 
 @media screen and (min-width: 1400px) {
     .frametext {
-        font-size: 1.1vw; 
     }
 
     .maptext{
-        font-size: 1.1vw;
     }
 }
 
@@ -183,14 +171,14 @@ body{
 @media screen and (min-width: 992px) {
     .mapselection {
         cursor: pointer;
-        border: 1.75px solid black;
+        border: 1px solid black;
         border-radius: 0px;
-        box-shadow: 1.75px 1.75px;
+        box-shadow: 1px 1px;
     }
 
     .mapselection.activemap {
         border-color: rgb(0, 0, 0);
-        box-shadow: 1.75px 1.75px black; 
+        box-shadow: 1px 1px black; 
         color: rgb(210, 41, 41);
     }
 }
@@ -221,7 +209,7 @@ path:hover{
     padding: 5px;
     border: 1px solid black;
     border-radius: 0px;
-    box-shadow: 2px 2px;
+    box-shadow: 1px 1px;
 }
 
 .region.caz{
@@ -436,14 +424,12 @@ path:hover{
 .sankeyhead{
     cursor: pointer;
     color: black;
-    font-size: x-large;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .tablehead{
     color: #757575;
-    font-size: x-large;
-    font-weight: 400;
+    font-weight: 500;
 }
 
 
@@ -456,6 +442,23 @@ path:hover{
     border: 1.75px solid black;
     border-radius: 0px;
     box-shadow: 1.75px 1.75px;
+}
+
+.sub-title{
+}
+
+.citation{
+    color: #757575;
+
+}
+
+.read-more{
+    color: rgb(202, 16, 16);
+}
+
+
+.journal-name{
+    color: rgb(202, 16, 16);
 }
 
 

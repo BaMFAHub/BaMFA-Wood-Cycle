@@ -1,6 +1,6 @@
 ## Global wood cycle
 
-This repository contains the Bayesian material flow analysis (BaMFA) codebase, and global and regional wood cycle data in the paper 'Global wood harvest is sufficient for a climate-friendly transition to timber cities' by Yayla et al.
+This repository contains the Bayesian material flow analysis (BaMFA) codebase, and global and regional wood cycle data in the paper 'Global wood harvest is sufficient for a climate-friendly transition to timber cities' by Yayla et al, published in <a href="https://doi.org/10.1038/s41893-025-01605-w" target="_blank"><i>*Nature Sustainability*</i></a>.
 
 See interactive Sankey diagrams <a href="https://alperenyayla.github.io/globalwoodcycle/" target="_blank" style=" text-decoration: none !important; color:red !important;">here &#10140;</a>
 
@@ -42,3 +42,7 @@ The <a href="https://github.com/alperenyayla/globalwoodcycle/tree/main/BaMFA" ta
 The BaMFA model produces posterior distributions of all child stock changes and flows by combining the prior distribution and data (including mass balance for all processes) via Bayes’ Theorem, which includes quantifying and propagating uncertainties. The posterior distribution provides estimates for each stock change or flow of interest via the posterior mean, as well as uncertainty quantification through 95% credible intervals.
 
 All quantitative global and regional wood cycle results in this study can be reproduced using specified input data tables and the BaMFA codebase.
+
+### Cite this study
+
+Yayla, A., Mason, A. R., Wang, J., van Ewijk, S. & Myers, R. J. Global wood harvest is sufficient for climate-friendly transitions to timber cities. <a href="https://doi.org/10.1038/s41893-025-01605-w" target="_blank"><i>Nat Sustain</i></a> (2025).
