@@ -43,6 +43,6 @@ The BaMFA model produces posterior distributions of all child stock changes and 
 
 All quantitative global and regional wood cycle results in this study can be reproduced using specified input data tables and the BaMFA codebase.
 
-### Cite this study
+## Cite this study
 
 Yayla, A., Mason, A. R., Wang, J., van Ewijk, S. & Myers, R. J. Global wood harvest is sufficient for climate-friendly transitions to timber cities. <a href="https://doi.org/10.1038/s41893-025-01605-w" target="_blank"><i>Nat Sustain</i></a> (2025).
