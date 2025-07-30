@@ -427,14 +427,18 @@ path:hover{
 
 
 .sankeyhead{
+    font-family: "forma-djr-display", sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.1cap;
     cursor: pointer;
     color: black;
-    font-weight: 600;
 }
 
 .tablehead{
-    color: #757575;
+    font-family: "forma-djr-display", sans-serif;
     font-weight: 600;
+    letter-spacing: 0.1cap;
+    color: #757575;
 }
 
 
