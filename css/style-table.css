@@ -1,4 +1,5 @@
 *{
+    font-family: "forma-djr-display", sans-serif;
     text-decoration: none;
     list-style: none;
     box-sizing: border-box;
@@ -36,6 +37,13 @@
 .head{
     border: 1px solid rgba(184, 181, 181, 0.823);
     border-radius: 25px;
+}
+
+.mainhead{
+    font-family: "forma-djr-display", sans-serif;
+    font-weight: 600;
+    border-radius: 0px;
+    letter-spacing: 0.1cap;
 }
 
 .btn{
